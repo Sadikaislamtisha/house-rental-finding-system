@@ -1,0 +1,6 @@
+{
+  "name": "RentEase — House Rental Finding System",
+  "description": "Verified house-rental discovery, direct landlord negotiation, smart-lockbox tours, and escrow booking platform for Dhaka, Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
